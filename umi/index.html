@@ -128,6 +128,7 @@ h1{font-family:var(--display);font-weight:900;font-size:clamp(26px,6.4vw,34px);l
 .hidden{display:none!important}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
+<script src="/analytics.js" async></script>
 </head>
 <body>
 <div class="wrap" id="app">
@@ -309,6 +310,7 @@ function show(){
   $('#form').classList.add('hidden');
   const {u,main:c,second:c2}=score();
   if(c.rare) addRare(c.id);
+  if(window.gtag) gtag('event','quiz_complete',{creature:c.name, rare:c.rare?'yes':'no'});
   const found=foundRares();
   const pal=byName(c.pal);
   const lines=explain(u,c);
