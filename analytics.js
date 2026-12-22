@@ -60,7 +60,7 @@ var CLARITY_ID = 'zph3izhpym';    // Microsoft Clarity のプロジェクトID
   var PLANS = {
     '3cI4gza7MgQ8aYNg6Kbsc00': '初回セッション',
     '8x2bJ15Rw8jCgj71bQbsc01': '単発セッション',
-    '4gM00jdjYeI0d6V9Imbsc05': '継続サポート'
+    '4gM00jdjYeI0d6V9Imbsc05': '月2回コース'
   };
 
   function send(name, params) {

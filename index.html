@@ -370,6 +370,53 @@ footer{background:#1A3A34;color:#C9DAD5;padding:36px 0;font-size:13px}
 .report-feature .report-cta{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
 .report-feature .report-cta .btn-main{background:#fff;color:var(--primary-deep);box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .report-feature .report-cta .btn-ghost{color:#fff;border-bottom-color:var(--accent)}
+
+/* 月1回コースのお知らせ（2026年12月〜） */
+.news{padding:0;overflow:hidden;background:linear-gradient(#f3a08a,#f9c39b 32%,#fbd9a8 60%,#FFF8EA 60%)}
+.news-title{color:#4a1d16;text-align:center;font-size:clamp(28px,6vw,46px);line-height:1.35;padding:40px 16px 0;position:relative;z-index:1}
+.news-title span{display:inline-block}
+.news-art{display:block;overflow:visible;width:100%;height:clamp(280px,42vw,480px)}
+.news-reason{position:relative;background:#FFF8EA;padding:44px 20px 52px}
+.news-reason div{max-width:680px;margin:0 auto;display:grid;gap:1.5em;font-size:16.5px;line-height:2.05}
+
+/* 料金カード */
+#price{background:#FFF4DE}
+.plan-first,.plan{background:var(--card);border-radius:22px;padding:26px 22px}
+.plan-first{display:grid;gap:12px 28px;align-items:center;margin-bottom:18px}
+.plans{display:grid;gap:18px}
+.plan{display:flex;flex-direction:column;gap:10px;position:relative}
+.plan h3,.plan-first h3{font-size:21px;color:var(--primary-deep)}
+.plan-for{font-size:15px}
+.plan-yen{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:36px;line-height:1.25;color:var(--primary-deep)}
+.plan-yen small{font-size:15px;font-weight:500}
+.plan ul{list-style:none;display:grid;gap:8px;margin-bottom:8px}
+.plan li{position:relative;padding-left:26px;font-size:16px;line-height:1.7}
+.plan li::before{content:"";position:absolute;left:3px;top:.5em;width:12px;height:12px;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg)}
+.plan-gain{font-size:15px;font-weight:700;color:#855A0C}
+.plan-gain span{display:inline-block}
+.plan-money{background:var(--primary-tint);color:var(--primary-deep);border-radius:12px;padding:10px 14px;font-weight:700;font-size:16px;line-height:1.6}
+.plan-money small{display:block;font-size:14px;font-weight:500;color:var(--ink)}
+.plan .btn-pay,.plan-first .btn-pay{font-size:16px;padding:14px 12px;text-align:center}
+.plan .btn-pay{margin-top:auto}
+.plan-star{background:var(--primary-deep);color:#fff;overflow:hidden;box-shadow:0 14px 30px rgba(31,79,71,.28)}
+.plan-star h3{font-size:25px}
+.plan-star h3,.plan-star .plan-yen{color:#FFE3A3}
+.plan-star .plan-for{font-weight:700}
+.plan-star .btn-pay{background:var(--accent);color:#33230A}
+.plan-star .btn-pay:hover{background:#F3BC5B}
+.plan-star .btn-pay.disabled{background:#FFE3A3}
+.plan-flower{position:absolute;right:-20px;top:-20px;width:112px;height:112px}
+@media (min-width:680px){.plan-first{grid-template-columns:1fr 1.4fr 1fr}}
+@media (min-width:900px){.plans{grid-template-columns:1.15fr 1.1fr .95fr}}
+.plan-rules{max-width:860px;margin:44px auto 0}
+.plan-rules h3{font-size:20px;color:var(--primary-deep);text-align:center}
+.plan-rules dl{display:grid;gap:22px 40px;margin-top:20px}
+.plan-rules dt{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:17px;color:#855A0C}
+.plan-rules dd{font-size:15.5px}
+.plan-rules dd p+p{margin-top:6px}
+@media (min-width:680px){.plan-rules dl{grid-template-columns:1fr 1fr}}
+.plan-more{margin-top:24px;text-align:center;font-size:15px}
+.plan-more a{font-weight:700}
 </style>
 <script src="/analytics.js" async></script>
 </head>
@@ -585,6 +632,15 @@ footer{background:#1A3A34;color:#C9DAD5;padding:36px 0;font-size:13px}
     </div>
   </section>
 
+  <!-- 月1回コースのお知らせ -->
+  <section class="news" id="monthly">
+    <!-- ここから見出し（公開から1か月ほどで、この行だけ外す） -->
+    <h2 class="news-title"><span>月1回コースを</span><span>始めました</span></h2>
+    <!-- ここまで見出し -->
+    <svg class="news-art" viewBox="0 0 1200 680" preserveAspectRatio="xMidYMax slice" role="img" aria-label="夕暮れの丘に建つ、明かりのついた2軒の家。離れた家どうしが、灯りの飾りでつながっている"><defs><linearGradient id="m1-hill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e79a7c"/><stop offset="1" stop-color="#d9826c"/></linearGradient><g id="m1-fa"><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(0)" fill="#e8634d"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(60)" fill="#f0795f"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(120)" fill="#e8634d"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(180)" fill="#f0795f"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(240)" fill="#e8634d"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(300)" fill="#f0795f"/><circle r="11" fill="#f2b632"/><circle cx="-3" cy="-3" r="5" fill="#ffe08a"/></g><g id="m1-fb"><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(0)" fill="#ffe3cf"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(60)" fill="#fff5e6"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(120)" fill="#ffe3cf"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(180)" fill="#fff5e6"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(240)" fill="#ffe3cf"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(300)" fill="#fff5e6"/><circle r="11" fill="#f2b632"/><circle cx="-3" cy="-3" r="5" fill="#ffe08a"/></g><g id="m1-fc"><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(0)" fill="#e98799"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(45)" fill="#f2a0ad"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(90)" fill="#e98799"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(135)" fill="#f2a0ad"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(180)" fill="#e98799"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(225)" fill="#f2a0ad"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(270)" fill="#e98799"/><ellipse cx="0" cy="-25" rx="15" ry="22" transform="rotate(315)" fill="#f2a0ad"/><circle r="11" fill="#f2b632"/><circle cx="-3" cy="-3" r="5" fill="#ffe08a"/></g></defs><circle cx="90" cy="60" r="3" fill="#fff6d8"/><circle cx="210" cy="120" r="2" fill="#fff6d8"/><circle cx="330" cy="40" r="2.5" fill="#fff6d8"/><circle cx="470" cy="95" r="3" fill="#fff6d8"/><circle cx="610" cy="50" r="2" fill="#fff6d8"/><circle cx="745" cy="110" r="3" fill="#fff6d8"/><circle cx="880" cy="45" r="2.5" fill="#fff6d8"/><circle cx="1010" cy="90" r="2" fill="#fff6d8"/><circle cx="1130" cy="55" r="3" fill="#fff6d8"/><circle cx="150" cy="190" r="2" fill="#fff6d8"/><circle cx="560" cy="170" r="2" fill="#fff6d8"/><circle cx="930" cy="175" r="2" fill="#fff6d8"/><circle cx="600" cy="330" r="150" fill="#ffe3a6" opacity=".4"/><circle cx="600" cy="330" r="98" fill="#fff0c4"/><path d="M0 400q180-110 400-30t420-20 380 10v330H0z" fill="url(#m1-hill)"/><path d="M0 470q220-110 470-10t730-70v300H0z" fill="#3f8a7b"/><path d="M0 560q300-90 620-20t580-40v190H0z" fill="#1f6459"/><g transform="translate(262 478) scale(0.98)"><path d="M0 0h150v-96H0z" fill="#fff1dc"/><path d="M108 0h42v-96h-42z" fill="#f1d3b1"/><path d="M-18-92 75-168 168-92z" fill="#1b5a53"/><path d="M75-168 168-92h-42z" fill="#0f3f3b"/><path d="M112-140v-34h18v48z" fill="#b5532f"/><circle cx="47" cy="-50" r="44" fill="#ffd977" opacity=".35"/><rect x="20" y="-74" width="54" height="46" rx="6" fill="#ffe59b"/><path d="M47-74v46M20-51h54" stroke="#b9772c" stroke-width="4"/><path d="M94 0v-44a15 15 0 0 1 30 0V0z" fill="#b5532f"/><circle cx="117" cy="-22" r="2.6" fill="#ffe59b"/></g><g transform="translate(800 462) scale(0.86)"><path d="M0 0h150v-96H0z" fill="#fde0d0"/><path d="M108 0h42v-96h-42z" fill="#eebfa8"/><path d="M-18-92 75-168 168-92z" fill="#1b5a53"/><path d="M75-168 168-92h-42z" fill="#0f3f3b"/><path d="M112-140v-34h18v48z" fill="#b5532f"/><circle cx="47" cy="-50" r="44" fill="#ffd977" opacity=".35"/><rect x="20" y="-74" width="54" height="46" rx="6" fill="#ffe59b"/><path d="M47-74v46M20-51h54" stroke="#b9772c" stroke-width="4"/><path d="M94 0v-44a15 15 0 0 1 30 0V0z" fill="#b5532f"/><circle cx="117" cy="-22" r="2.6" fill="#ffe59b"/></g><path d="M412 372Q605 470 790 370" fill="none" stroke="#0f3f3b" stroke-width="3"/><circle cx="444" cy="394" r="13" fill="#ffd977" opacity=".35"/><circle cx="444" cy="394" r="5.5" fill="#fff0b8"/><circle cx="476" cy="406" r="13" fill="#ffd977" opacity=".35"/><circle cx="476" cy="406" r="5.5" fill="#fff0b8"/><circle cx="508" cy="416" r="13" fill="#ffd977" opacity=".35"/><circle cx="508" cy="416" r="5.5" fill="#fff0b8"/><circle cx="540" cy="422" r="13" fill="#ffd977" opacity=".35"/><circle cx="540" cy="422" r="5.5" fill="#fff0b8"/><circle cx="571" cy="426" r="13" fill="#ffd977" opacity=".35"/><circle cx="571" cy="426" r="5.5" fill="#fff0b8"/><circle cx="603" cy="428" r="13" fill="#ffd977" opacity=".35"/><circle cx="603" cy="428" r="5.5" fill="#fff0b8"/><circle cx="634" cy="426" r="13" fill="#ffd977" opacity=".35"/><circle cx="634" cy="426" r="5.5" fill="#fff0b8"/><circle cx="666" cy="422" r="13" fill="#ffd977" opacity=".35"/><circle cx="666" cy="422" r="5.5" fill="#fff0b8"/><circle cx="697" cy="415" r="13" fill="#ffd977" opacity=".35"/><circle cx="697" cy="415" r="5.5" fill="#fff0b8"/><circle cx="728" cy="405" r="13" fill="#ffd977" opacity=".35"/><circle cx="728" cy="405" r="5.5" fill="#fff0b8"/><circle cx="759" cy="392" r="13" fill="#ffd977" opacity=".35"/><circle cx="759" cy="392" r="5.5" fill="#fff0b8"/><path d="M40 585q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M38 647q-34-6-40-34 32 0 40 34M40 635q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fa" transform="translate(40 585) scale(1.25) rotate(0)"/><path d="M130 612q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M128 674q-34-6-40-34 32 0 40 34M130 662q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fb" transform="translate(130 612) scale(0.95) rotate(0)"/><path d="M215 590q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M213 652q-34-6-40-34 32 0 40 34M215 640q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fc" transform="translate(215 590) scale(1.1) rotate(0)"/><path d="M300 622q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M298 684q-34-6-40-34 32 0 40 34M300 672q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fa" transform="translate(300 622) scale(0.8) rotate(0)"/><path d="M395 606q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M393 668q-34-6-40-34 32 0 40 34M395 656q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fb" transform="translate(395 606) scale(0.95) rotate(0)"/><path d="M490 628q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M488 690q-34-6-40-34 32 0 40 34M490 678q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fc" transform="translate(490 628) scale(0.75) rotate(0)"/><path d="M590 612q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M588 674q-34-6-40-34 32 0 40 34M590 662q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fa" transform="translate(590 612) scale(0.9) rotate(0)"/><path d="M690 628q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M688 690q-34-6-40-34 32 0 40 34M690 678q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fb" transform="translate(690 628) scale(0.75) rotate(0)"/><path d="M785 606q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M783 668q-34-6-40-34 32 0 40 34M785 656q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fc" transform="translate(785 606) scale(0.95) rotate(0)"/><path d="M880 624q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M878 686q-34-6-40-34 32 0 40 34M880 674q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fa" transform="translate(880 624) scale(0.8) rotate(0)"/><path d="M975 594q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M973 656q-34-6-40-34 32 0 40 34M975 644q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fb" transform="translate(975 594) scale(1.1) rotate(0)"/><path d="M1070 612q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M1068 674q-34-6-40-34 32 0 40 34M1070 662q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fa" transform="translate(1070 612) scale(0.95) rotate(0)"/><path d="M1160 586q-8 50 4 110" stroke="#1d6a5d" stroke-width="6" fill="none"/><path d="M1158 648q-34-6-40-34 32 0 40 34M1160 636q32-8 36-34-30 4-36 34" fill="#2b7d6b"/><use href="#m1-fc" transform="translate(1160 586) scale(1.25) rotate(0)"/></svg>
+    <div class="news-reason"><div><p>子どものことを考えるとき、私は、家族をまるごと見ることが大切だと思っています。<br>お子さんの様子だけでなく、毎日そばにいる保護者の方の気持ちも、同じくらい気になります。</p><p>ただ、近い人ほど、言いにくいことがありますよね。<br>仲のいい友人にも、ご近所にも、学校にも話せない。<br>そんなとき、少し離れた場所に、安心して本音で話せる人がいる。<br>それだけで、違ってくるものがあると思っています。</p><p>一度きりで終わらず、そんな相手として続けて使っていただけるように、月1回コースをつくりました。</p></div></div>
+  </section>
+
   <!-- 料金 -->
   <section id="price" aria-labelledby="price-h">
     <div class="wrap">
@@ -596,42 +652,89 @@ footer{background:#1A3A34;color:#C9DAD5;padding:36px 0;font-size:13px}
       <p class="report-note">どのメニューも、相談のあとに<strong>「これから取り組めること」をまとめたA4のレポート</strong>をお届けします。</p>
       <a class="report-sample" href="report-sample.jpg" target="_blank" rel="noopener"><img src="report-sample-thumb.jpg" width="120" height="170" alt="相談レポートの見本（内容は架空です）" loading="lazy"><span><b>レポートの見本を見る</b><small>A4・1枚／内容は架空の例です</small></span></a>
 
-      <div class="price-grid">
-
-        <div class="price-card">
+      <div class="plan-first">
+        <div>
           <h3>初回セッション</h3>
-          <p class="duration">50分・初めての方限定</p>
-          <p class="price">5,500<small>円（税込）</small></p>
-          <p class="per">単発セッションの半額</p>
-          <p class="guarantee">合わなければ全額返金<small>お申し出はセッション後24時間以内</small></p>
-          <p class="desc">現在のお悩みとご状況をじっくり伺い、今後の関わり方の方向性を一緒に整理します。相性のご確認を兼ねた入口のセッションです。</p>
-          <a class="btn-pay" href="https://buy.stripe.com/3cI4gza7MgQ8aYNg6Kbsc00">初回セッションに申し込む</a>
+          <p class="plan-yen">5,500<small>円（税込）</small></p>
+        </div>
+        <div>
+          <p class="plan-for">50分・初めての方限定（単発の半額）</p>
+          <p class="plan-money">合わなければ全額返金<small>お申し出はセッション後24時間以内</small></p>
+        </div>
+        <a class="btn-pay" href="https://buy.stripe.com/3cI4gza7MgQ8aYNg6Kbsc00">初回セッションに申し込む</a>
+      </div>
+
+      <div class="plans">
+
+        <div class="plan plan-star">
+          <svg class="plan-flower" viewBox="-60 -60 120 120" aria-hidden="true"><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(0)" fill="#e8634d"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(60)" fill="#f0795f"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(120)" fill="#e8634d"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(180)" fill="#f0795f"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(240)" fill="#e8634d"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(300)" fill="#f0795f"/><circle r="13" fill="#E8A93C"/><circle cx="-3" cy="-3" r="6" fill="#ffe08a"/></svg>
+          <h3>月1回コース</h3>
+          <p class="plan-for">続けて様子を見ていきたい方に</p>
+          <p class="plan-yen">8,900<small>円（税込）/ 月</small></p>
+          <ul>
+            <li>50分のご相談を月1回</li>
+            <li>レポート付き</li>
+            <li>相談メール 月3件まで<br>3営業日以内に返信</li>
+          </ul>
+          <!-- MONTHLY1_LINK：Stripeの決済リンクが届いたら差し替える -->
+          <a class="btn-pay disabled" aria-disabled="true">準備中</a>
         </div>
 
-        <div class="price-card">
+        <div class="plan">
+          <h3>月2回コース</h3>
+          <p class="plan-for">じっくり取り組みたい方に</p>
+          <p class="plan-yen">19,800<small>円（税込）/ 月</small></p>
+          <ul>
+            <li>50分のご相談を月2回</li>
+            <li>レポート付き</li>
+            <li><strong>相談メール 件数の制限なし<br>1通ずつ・3営業日以内に返信</strong></li>
+          </ul>
+          <p class="plan-gain">1回あたり9,900円<span>（単発より10%お得）</span></p>
+          <a class="btn-pay" href="https://buy.stripe.com/4gM00jdjYeI0d6V9Imbsc05">月2回コースに申し込む</a>
+        </div>
+
+        <div class="plan">
           <h3>単発セッション</h3>
-          <p class="duration">50分・1回ごと</p>
-          <p class="price">11,000<small>円（税込）</small></p>
-          <p class="per">&nbsp;</p>
-          <p class="desc">必要なときに、必要な分だけ。就学相談の前、学校との面談の前など、節目のタイミングでのご利用に適しています。</p>
+          <p class="plan-for">必要なときだけ使いたい方に</p>
+          <p class="plan-yen">11,000<small>円（税込）</small></p>
+          <ul>
+            <li>50分・1回ごと</li>
+            <li>レポート付き</li>
+            <li>来月のお約束はありません</li>
+          </ul>
           <a class="btn-pay" href="https://buy.stripe.com/8x2bJ15Rw8jCgj71bQbsc01">単発セッションに申し込む</a>
-        </div>
-
-        <div class="price-card featured">
-          <span class="badge">おすすめ</span>
-          <h3>継続サポート</h3>
-          <p class="duration">50分 × 月2回まで</p>
-          <p class="price">19,800<small>円（税込）/ 月</small></p>
-          <p class="per">1回あたり 9,900円（単発より10%お得）</p>
-          <p class="desc">隔週の定期セッションで、お子さまの変化に合わせて継続的に伴走します。不登校や発達特性など、腰を据えて取り組みたいご家庭に。</p>
-          <a class="btn-pay" href="https://buy.stripe.com/4gM00jdjYeI0d6V9Imbsc05">継続サポートに申し込む</a>
         </div>
 
       </div>
 
+      <div class="plan-rules" id="course-rules">
+        <h3>相談メールと月額コースの使い方</h3>
+        <dl>
+        <div>
+          <dt>返信と件数の数え方</dt>
+          <dd>
+            <p>相談メールは3営業日以内に返信します。相談1通と返信1通で1件です。</p>
+            <p>月1回コースは月3件まで。月2回コースは<strong>件数の制限なし</strong>で、<strong>1通ずつ・3営業日以内に返信</strong>します。次の相談は、前の相談への返信が届いてからお送りください。</p>
+          </dd>
+        </div>
+        <div>
+          <dt>1つのご家庭で1つの契約</dt>
+          <dd>相談メールはご家族のどなたからでも送れます。件数はご家庭で合計します。</dd>
+        </div>
+        <div>
+          <dt>セッションへの参加</dt>
+          <dd>保護者だけ、お子さんだけ、一緒のいずれでもご相談いただけます。お子さんが参加する場合は、保護者のお申し込みと同意が必要です。</dd>
+        </div>
+        <div>
+          <dt>お支払いと繰り越し</dt>
+          <dd>月額コースは、毎月、お申し込みと同じ日に自動決済します（同じ日がない月は月末）。いつでも解約できます。使わなかったセッション回数や相談メール件数は、翌月に繰り越せません。</dd>
+        </div>
+      </dl>
+      </div>
+
       <div class="theme-note">
         <h3>「勉強はできるのに、学校がしんどい」お子さまのご相談も</h3>
-        <p>成績は悪くない。むしろよくできる。それなのに学校に行きたがらない——「勉強ができるのだから問題ないはず」と言われ、相談先が見つからないままこられた方へ。学校側の事情を知る立場と、当事者としての実感の両方から、選択肢を一緒に探します。いわゆる「浮きこぼれ」やギフテッドのご相談も、上の3つのメニューで同じ料金でお受けしています。</p>
+        <p>成績は悪くない。むしろよくできる。それなのに学校に行きたがらない——「勉強ができるのだから問題ないはず」と言われ、相談先が見つからないままこられた方へ。学校側の事情を知る立場と、当事者としての実感の両方から、選択肢を一緒に探します。いわゆる「浮きこぼれ」やギフテッドのご相談も、上の4つのメニューで同じ料金でお受けしています。</p>
         <p class="theme-link"><a href="ukikobore.html">浮きこぼれ・ギフテッドのご相談について、くわしくはこちら →</a></p>
       </div>
 
@@ -718,7 +821,7 @@ footer{background:#1A3A34;color:#C9DAD5;padding:36px 0;font-size:13px}
         </details>
         <details>
           <summary>子ども本人が同席しなくてもいいですか？</summary>
-          <p class="faq-a">はい、保護者の方おひとりでのご相談で問題ありません（実際、保護者のみのご相談が中心です）。お子さま本人がセッションを受ける場合は、保護者の方のお申込みと同意を必須としています。</p>
+          <p class="faq-a">はい。保護者だけでもご相談いただけます。お子さんだけでの参加や、保護者とお子さんが一緒に参加することもできます。お子さんが参加する場合は、保護者のお申し込みと同意が必要です。</p>
         </details>
         <details>
           <summary>相談したことが学校や周囲に知られませんか？</summary>
@@ -741,8 +844,16 @@ footer{background:#1A3A34;color:#C9DAD5;padding:36px 0;font-size:13px}
           <p class="faq-a">セッション終了後24時間以内に、メール（support@borderless-star.com）でご連絡ください。理由はお聞きせず、初回セッションの料金を全額お返しします。お支払いに使われたクレジットカードへの返金のため、カード会社によっては反映まで数日かかることがあります。</p>
         </details>
         <details>
-          <summary>継続サポートの解約はいつでもできますか？</summary>
-          <p class="faq-a">はい、いつでも解約手続きが可能です。解約後もその月の請求期間の終わりまでは月2回のセッションをご利用いただけます。日割りの返金はありません。</p>
+          <summary>月額コースはいつでも解約できますか？</summary>
+          <p class="faq-a">はい。月1回・月2回コースとも、いつでも解約できます。解約後も、支払い済みの請求期間の終了まではご利用いただけます。日割り返金はありません。</p>
+        </details>
+        <details>
+          <summary>家族の誰が相談メールを送れますか？</summary>
+          <p class="faq-a">ご家族のどなたからでも送れます。相談1通と返信1通で1件と数え、件数はご家庭で合計します。</p>
+        </details>
+        <details>
+          <summary>使わなかったセッションや相談メールは翌月に使えますか？</summary>
+          <p class="faq-a">使わなかったセッション回数や相談メール件数は、翌月に繰り越せません。</p>
         </details>
       </div>
     </div>

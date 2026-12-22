@@ -350,6 +350,44 @@ footer{background:#1A3A34;color:#C9DAD5;padding:36px 0;font-size:13px}
 .sheet-tip{max-width:720px;margin:24px auto 0;text-align:center;font-size:14px;color:var(--ink-soft)}
 .sheet-tip a{color:var(--primary);font-weight:700}
 
+/* 料金カード */
+#price{background:#FFF4DE}
+.plan-first,.plan{background:var(--card);border-radius:22px;padding:26px 22px}
+.plan-first{display:grid;gap:12px 28px;align-items:center;margin-bottom:18px}
+.plans{display:grid;gap:18px}
+.plan{display:flex;flex-direction:column;gap:10px;position:relative}
+.plan h3,.plan-first h3{font-size:21px;color:var(--primary-deep)}
+.plan-for{font-size:15px}
+.plan-yen{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:36px;line-height:1.25;color:var(--primary-deep)}
+.plan-yen small{font-size:15px;font-weight:500}
+.plan ul{list-style:none;display:grid;gap:8px;margin-bottom:8px}
+.plan li{position:relative;padding-left:26px;font-size:16px;line-height:1.7}
+.plan li::before{content:"";position:absolute;left:3px;top:.5em;width:12px;height:12px;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg)}
+.plan-gain{font-size:15px;font-weight:700;color:#855A0C}
+.plan-gain span{display:inline-block}
+.plan-money{background:var(--primary-tint);color:var(--primary-deep);border-radius:12px;padding:10px 14px;font-weight:700;font-size:16px;line-height:1.6}
+.plan-money small{display:block;font-size:14px;font-weight:500;color:var(--ink)}
+.plan .btn-pay,.plan-first .btn-pay{font-size:16px;padding:14px 12px;text-align:center}
+.plan .btn-pay{margin-top:auto}
+.plan-star{background:var(--primary-deep);color:#fff;overflow:hidden;box-shadow:0 14px 30px rgba(31,79,71,.28)}
+.plan-star h3{font-size:25px}
+.plan-star h3,.plan-star .plan-yen{color:#FFE3A3}
+.plan-star .plan-for{font-weight:700}
+.plan-star .btn-pay{background:var(--accent);color:#33230A}
+.plan-star .btn-pay:hover{background:#F3BC5B}
+.plan-star .btn-pay.disabled{background:#FFE3A3}
+.plan-flower{position:absolute;right:-20px;top:-20px;width:112px;height:112px}
+@media (min-width:680px){.plan-first{grid-template-columns:1fr 1.4fr 1fr}}
+@media (min-width:900px){.plans{grid-template-columns:1.15fr 1.1fr .95fr}}
+.plan-rules{max-width:860px;margin:44px auto 0}
+.plan-rules h3{font-size:20px;color:var(--primary-deep);text-align:center}
+.plan-rules dl{display:grid;gap:22px 40px;margin-top:20px}
+.plan-rules dt{font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:17px;color:#855A0C}
+.plan-rules dd{font-size:15.5px}
+.plan-rules dd p+p{margin-top:6px}
+@media (min-width:680px){.plan-rules dl{grid-template-columns:1fr 1fr}}
+.plan-more{margin-top:24px;text-align:center;font-size:15px}
+.plan-more a{font-weight:700}
 </style>
 <script src="/analytics.js" async></script>
 </head>
@@ -473,38 +511,62 @@ footer{background:#1A3A34;color:#C9DAD5;padding:36px 0;font-size:13px}
       <p class="report-note">どのメニューも、相談のあとに<strong>「これから取り組めること」をまとめたA4のレポート</strong>をお届けします。</p>
       <a class="report-sample" href="report-sample.jpg" target="_blank" rel="noopener"><img src="report-sample-thumb.jpg" width="120" height="170" alt="相談レポートの見本（内容は架空です）" loading="lazy"><span><b>レポートの見本を見る</b><small>A4・1枚／内容は架空の例です</small></span></a>
 
-      <div class="price-grid">
-
-        <div class="price-card">
+      <div class="plan-first">
+        <div>
           <h3>初回セッション</h3>
-          <p class="duration">50分・初めての方限定</p>
-          <p class="price">5,500<small>円（税込）</small></p>
-          <p class="per">単発セッションの半額</p>
-          <p class="guarantee">合わなければ全額返金<small>お申し出はセッション後24時間以内</small></p>
-          <p class="desc">現在のお悩みとご状況をじっくり伺い、今後の関わり方の方向性を一緒に整理します。相性のご確認を兼ねた入口のセッションです。</p>
-          <a class="btn-pay" href="https://buy.stripe.com/3cI4gza7MgQ8aYNg6Kbsc00">初回セッションに申し込む</a>
+          <p class="plan-yen">5,500<small>円（税込）</small></p>
+        </div>
+        <div>
+          <p class="plan-for">50分・初めての方限定（単発の半額）</p>
+          <p class="plan-money">合わなければ全額返金<small>お申し出はセッション後24時間以内</small></p>
+        </div>
+        <a class="btn-pay" href="https://buy.stripe.com/3cI4gza7MgQ8aYNg6Kbsc00">初回セッションに申し込む</a>
+      </div>
+
+      <div class="plans">
+
+        <div class="plan plan-star">
+          <svg class="plan-flower" viewBox="-60 -60 120 120" aria-hidden="true"><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(0)" fill="#e8634d"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(60)" fill="#f0795f"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(120)" fill="#e8634d"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(180)" fill="#f0795f"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(240)" fill="#e8634d"/><ellipse cx="0" cy="-29" rx="17" ry="25" transform="rotate(300)" fill="#f0795f"/><circle r="13" fill="#E8A93C"/><circle cx="-3" cy="-3" r="6" fill="#ffe08a"/></svg>
+          <h3>月1回コース</h3>
+          <p class="plan-for">続けて様子を見ていきたい方に</p>
+          <p class="plan-yen">8,900<small>円（税込）/ 月</small></p>
+          <ul>
+            <li>50分のご相談を月1回</li>
+            <li>レポート付き</li>
+            <li>相談メール 月3件まで<br>3営業日以内に返信</li>
+          </ul>
+          <!-- MONTHLY1_LINK：Stripeの決済リンクが届いたら差し替える -->
+          <a class="btn-pay disabled" aria-disabled="true">準備中</a>
         </div>
 
-        <div class="price-card">
+        <div class="plan">
+          <h3>月2回コース</h3>
+          <p class="plan-for">じっくり取り組みたい方に</p>
+          <p class="plan-yen">19,800<small>円（税込）/ 月</small></p>
+          <ul>
+            <li>50分のご相談を月2回</li>
+            <li>レポート付き</li>
+            <li><strong>相談メール 件数の制限なし<br>1通ずつ・3営業日以内に返信</strong></li>
+          </ul>
+          <p class="plan-gain">1回あたり9,900円<span>（単発より10%お得）</span></p>
+          <a class="btn-pay" href="https://buy.stripe.com/4gM00jdjYeI0d6V9Imbsc05">月2回コースに申し込む</a>
+        </div>
+
+        <div class="plan">
           <h3>単発セッション</h3>
-          <p class="duration">50分・1回ごと</p>
-          <p class="price">11,000<small>円（税込）</small></p>
-          <p class="per">&nbsp;</p>
-          <p class="desc">必要なときに、必要な分だけ。就学相談の前、学校との面談の前など、節目のタイミングでのご利用に適しています。</p>
+          <p class="plan-for">必要なときだけ使いたい方に</p>
+          <p class="plan-yen">11,000<small>円（税込）</small></p>
+          <ul>
+            <li>50分・1回ごと</li>
+            <li>レポート付き</li>
+            <li>来月のお約束はありません</li>
+          </ul>
           <a class="btn-pay" href="https://buy.stripe.com/8x2bJ15Rw8jCgj71bQbsc01">単発セッションに申し込む</a>
         </div>
 
-        <div class="price-card featured">
-          <span class="badge">おすすめ</span>
-          <h3>継続サポート</h3>
-          <p class="duration">50分 × 月2回まで</p>
-          <p class="price">19,800<small>円（税込）/ 月</small></p>
-          <p class="per">1回あたり 9,900円（単発より10%お得）</p>
-          <p class="desc">隔週の定期セッションで、お子さまの変化に合わせて継続的に伴走します。不登校や発達特性など、腰を据えて取り組みたいご家庭に。</p>
-          <a class="btn-pay" href="https://buy.stripe.com/4gM00jdjYeI0d6V9Imbsc05">継続サポートに申し込む</a>
-        </div>
-
       </div>
+
+      <p class="plan-more"><a href="./#course-rules">相談メールと月額コースの使い方は、こちら →</a></p>
 
       <div class="session-note">
         <strong>セッションについて</strong><br>
@@ -531,7 +593,7 @@ footer{background:#1A3A34;color:#C9DAD5;padding:36px 0;font-size:13px}
         </details>
         <details>
           <summary>ほかの相談と料金は違いますか？</summary>
-          <p class="faq-a">同じです。初回セッション・単発セッション・継続サポートのどれでもお受けしています。初回は50分5,500円で、合わなければ全額お返しします。</p>
+          <p class="faq-a">同じです。初回セッション・単発セッション・月1回コース・月2回コースのどれでもお受けしています。初回は50分5,500円で、合わなければ全額お返しします。</p>
         </details>
         <details>
           <summary>勉強ができる子のことで相談するのは、気が引けます。</summary>
